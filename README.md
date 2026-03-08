@@ -1,4 +1,4 @@
-<p>Project Overview
+<p>#Project Overview
 The WebChat Application is a real-time messaging platform built on the MERN stack with Socket.IO for instant communication. It allows users to register, log in, and chat seamlessly with others in real time. The app is designed to be scalable, responsive, and user-friendly.</p>
 🚀 Features
 - 🔐 User Authentication (signup/login with JWT)
